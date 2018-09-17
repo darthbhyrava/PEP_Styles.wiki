@@ -2,11 +2,9 @@ The [PEP](https://www.python.org/dev/peps/pep-0008/#id18) guidelines state that 
 
 [This](https://youtu.be/SsoOG6ZeyUI) is how I feel when people use spaces.
 
-Please don't use spaces. 
+Please don't use spaces. I know I'm going against [92%](https://ukupat.github.io/tabs-or-spaces/) of all Python coders here, and against the holy PEP grail. But please don't.
 
-Let's make the world a better place. 
-
-Thank you. 
+Use tabs. Let's make the world a better place. Thank you. 
 
 ***
 
