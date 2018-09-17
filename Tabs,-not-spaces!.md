@@ -7,3 +7,10 @@ Please don't use spaces.
 Let's make the world a better place. 
 
 Thank you. 
+
+***
+
+Now, Python 3 disallows mixing the use of tabs and spaces for indentation. We must keep the code consistent with whatever we choose to use (tabs!). Also, a tab should be equivalent to an indentation of 4 spaces. No more, no less.
+
+When invoking the Python 2 command line interpreter with the -t option, it issues warnings about code that illegally mixes tabs and spaces. When using -tt these warnings become errors. 
+
