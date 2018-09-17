@@ -36,3 +36,26 @@ def long_function_name(
 	var_four):
 	print(var_one)
 ```
+### If statements
+The `if (` is 4 spaces long, hence visual confusion with 
+the next line. Multiple ways to deal with this are: 
+- No extra indentation
+```
+if (this is one line
+    and this another)
+    do_nothing()
+```
+- Add a comment, which will provide some distinction in editors supporting 
+syntax highlighting.
+```
+if (this_is_one_thing and
+    that_is_another_thing):
+    # Since both conditions are true, we can proceed.
+    do_something()
+```
+- Add some extra indentation on the conditional continuation line.
+```
+if (this_is_one_thing
+        and that_is_another_thing):
+    do_something()
+```
