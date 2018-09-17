@@ -36,6 +36,7 @@ def long_function_name(
 	var_four):
 	print(var_one)
 ```
+***
 ### If statements
 The `if (` is 4 spaces long, hence visual confusion with 
 the next line. Multiple ways to deal with this are: 
@@ -58,4 +59,27 @@ if (this_is_one_thing and
 if (this_is_one_thing
         and that_is_another_thing):
     do_something()
+```
+***
+The closing brace/bracket/parenthesis on multi line constructs may either line up under the first non-whitespace character of the last line of list, as in:
+```
+my_list = [
+    1, 2, 3,
+    4, 5, 6,
+    ]
+result = some_function_that_takes_arguments(
+    'a', 'b', 'c',
+    'd', 'e', 'f',
+    )
+```
+or it may be lined up under the first character of the line that starts the multiline construct, as in:
+```
+my_list = [
+    1, 2, 3,
+    4, 5, 6,
+]
+result = some_function_that_takes_arguments(
+    'a', 'b', 'c',
+    'd', 'e', 'f',
+)
 ```
