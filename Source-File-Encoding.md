@@ -18,6 +18,8 @@
     ```
     from subprocess import Popen, PIPE
     ```
+- Python mandates that future-imports must appear in the module before any other code except docstrings:
+`from __future__ import absolute_import`.
 - Imports are always put at the top of the file, just after any module comments and docstrings, and before module globals and constants. 
 - Imports should be grouped in the following order:
     - Standard library imports
