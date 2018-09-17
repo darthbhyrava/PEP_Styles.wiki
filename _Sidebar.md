@@ -5,4 +5,6 @@
     - [Tabs or Spaces?](https://github.com/darthbhyrava/PEP_Styles/wiki/Tabs,-not-spaces!)
     - [Maximum Line Lengths](https://github.com/darthbhyrava/PEP_Styles/wiki/Maximum-Line-Lengths)
     - [Binary Operators](https://github.com/darthbhyrava/PEP_Styles/wiki/Binary-Operators)
-    - [Blank Lines]()
+    - [Blank Lines](https://github.com/darthbhyrava/PEP_Styles/wiki/Blank-Lines)
+    - [Source File Encoding](https://github.com/darthbhyrava/PEP_Styles/wiki/Source-File-Encoding)
+    - [Module Level Dunder Names](https://www.python.org/dev/peps/pep-0008/#module-level-dunder-names)
