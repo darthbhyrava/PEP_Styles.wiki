@@ -39,10 +39,10 @@ def long_function_name(
 ### If statements
 The `if (` is 4 spaces long, hence visual confusion with 
 the next line. Multiple ways to deal with this are: 
-- No extra indentation
+- __No extra indentation__
 ```
 if (this is one line
-    and this another)
+    and this another):
     do_nothing()
 ```
 - Add a comment, which will provide some distinction in editors supporting 
