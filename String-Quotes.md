@@ -5,10 +5,17 @@
     msg = "Good morning to all of you!"
     print "Hi, my message for you is {}.".format(msg)
     ```
-    - Single quotes for small strings
+    - Single quotes for small/symbol-like strings
+    ```
+    letter = 'a'
+    ```
     - Triple quotes for docstrings:
     ```
     def new_message(language, message):
         """Return a language-appropriate string reporting the light count."""
         return message, language
+    ```
+    - Raw string literals for regular expressions even if they aren't needed.
+    ```
+     return re.search(r"(?i)(arr|avast|yohoho)!", message)
     ```
