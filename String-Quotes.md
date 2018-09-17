@@ -19,3 +19,8 @@
     ```
      return re.search(r"(?i)(arr|avast|yohoho)!", message)
     ```
+    - For quoting quotes, here's my preference:
+    ```
+    mystringliteral1="this is a string with 'quotes'"
+    mystringliteral2="""this is a string with "quotes" and more 'quotes'"""
+    ```
