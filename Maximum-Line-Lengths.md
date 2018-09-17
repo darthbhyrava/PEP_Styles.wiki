@@ -10,3 +10,4 @@
      open('/path/to/some/file/being/written', 'w') as file_2:
     file_2.write(file_1.read())
     ```
+- Same for assert statements. For multiple line indentation, refer to multiline-if statements.
