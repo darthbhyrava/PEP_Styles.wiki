@@ -1,4 +1,4 @@
-### General Indentation 
+### Indentation guidelines for general cases.
 - Aligned with opening delimiter
 ```
 foo = long_function_name(var_one, var_two,
