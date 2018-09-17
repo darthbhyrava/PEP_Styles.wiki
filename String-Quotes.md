@@ -7,8 +7,8 @@
     ```
     - Single quotes for small strings
     - Triple quotes for docstrings:
-      ```
-      def new_message(language, message):
-          """Return a language-appropriate string reporting the light count."""
-          return message, language
-      ```
+    ```
+    def new_message(language, message):
+        """Return a language-appropriate string reporting the light count."""
+        return message, language
+    ```
