@@ -11,7 +11,7 @@ def long_function_name(
 		var_four):
 	print(var_one)
 ```
-- Hanging indents should add a level (__IT'S-__)
+- __Hanging indents should add a level__
 ``` 
 foo = long_function_name(
 	var_one, var_two,
