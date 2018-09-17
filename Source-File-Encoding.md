@@ -46,3 +46,5 @@
     import foo.bar.yourclass
     ```
     and then use `myclass.MyClass` and `foo.bar.yourclass.YourClass`.
+ - Avoid wildcard imports (`from module import *`) at all costs. They mess up as they make it unclear which names are present in the namespace, confusing both readers and many automated tools. 
+    
