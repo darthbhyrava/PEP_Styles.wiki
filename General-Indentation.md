@@ -61,6 +61,7 @@ if (this_is_one_thing
     do_something()
 ```
 ***
+### Closing Lines
 The closing brace/bracket/parenthesis on multi line constructs may either line up under the first non-whitespace character of the last line of list, as in:
 ```
 my_list = [
