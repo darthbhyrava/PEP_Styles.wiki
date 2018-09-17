@@ -3,8 +3,8 @@
 - Nominal line length can be increased from 80 to 100 characters (docstrings/comments still at 72)
 - Wrap long lines using Python's implied line continuation inside parentheses, brackets and braces. 
 - Long lines can also be broken over multiple lines by wrapping expressions in parentheses. 
-- Try __NOT__ to use a backslash for line continuation.
-    - Long, multiple with-statements cannot use implicit continuation, so backslashes:
+- Try __NOT__ to use a backslash for line continuation, except in the case of:
+    - Long, multiple with-statements which cannot use implicit continuation.
     ```
     with open('/path/to/some/file/you/want/to/read') as file_1, \
      open('/path/to/some/file/being/written', 'w') as file_2:
