@@ -20,3 +20,53 @@
     ham[lower:upper], ham[lower:upper:], ham[lower::step]
     ham[lower+offset : upper+offset]
     ```
+ - Immediately before the open parenthesis that starts the argument list of a function call.
+    ```
+    Yes: spam(1)
+    No:  spam (1)
+    ```
+ - Immediately before the open parenthesis that starts an indexing or slicing.
+    ```
+    Yes: dct['key'] = lst[index]
+    No:  dct ['key'] = lst [index]
+    ```
+ - More than one space around an assignment (or other) operator to align it with another.
+    ```
+    Yes:
+    x = 1
+    y = 2
+    long_variable = 3
+    No:
+    x             = 1
+    y             = 2
+    long_variable = 3
+    ```
+ - Avoid trailing whitespace anywhere.
+ - Always surround binary operators with a single space on either side: assignment (=), augmented assignment (+=, -= etc.), comparisons (==, <, >, !=, <>, <=, >=, in, not in, is, is not), Booleans (and, or, not).
+ - If operators with different priorities are used, consider adding whitespace around the operators with the lowest priority(ies). Use your own judgment; however, never use more than one space, and always have the same amount of whitespace on both sides of a binary operator.
+    ```
+    Yes:
+    i = i + 1
+    submitted += 1
+    x = x*2 - 1
+    hypot2 = x*x + y*y
+    c = (a+b) * (a-b)
+    
+    No:
+    i=i+1
+    submitted +=1
+    x = x * 2 - 1
+    hypot2 = x * x + y * y
+    c = (a + b) * (a - b)
+    ```
+ - Don't use spaces around the = sign when used to indicate a keyword argument or a default parameter value.
+    ```
+    Yes:
+    def complex(real, imag=0.0):
+        return magic(r=real, i=imag)
+
+    No:
+    def complex(real, imag = 0.0):
+        return magic(r = real, i = imag)
+    ```
+    
