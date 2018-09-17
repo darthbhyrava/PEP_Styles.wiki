@@ -18,4 +18,31 @@
     ```
     from subprocess import Popen, PIPE
     ```
-    
+- Imports are always put at the top of the file, just after any module comments and docstrings, and before module globals and constants. 
+- Imports should be grouped in the following order:
+    - Standard library imports
+    - Related third party imports
+    - Local application/library specific imports
+    There should be blank line between each group of imports.
+- Absolute imports are better than relative imports. Go for this:
+    ```
+    import mypkg.sibling
+    from mypkg import sibling
+    from mypkg.sibling import example
+    ```
+    Over this:
+    ```
+    import  .sibling
+    from . import sibling
+    ```
+ - When importing a class from a class-containing module, use this:
+    ```
+    from myclass import MyClass
+    from foo.bar.yourclass import YourClass
+    ```
+    If there are name clashes, import explicitly:
+    ```
+    import myclass
+    import foo.bar.yourclass
+    ```
+    and then use `myclass.MyClass` and `foo.bar.yourclass.YourClass`.
