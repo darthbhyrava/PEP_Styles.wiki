@@ -2,16 +2,19 @@
     - Immediately inside parentheses, brackets or braces.
     ```
     Yes: spam(ham[1], {eggs: 2})
+
     No: spam( ham[ 1 ], { eggs: 2 } )
     ```
     - Between a trailing comma and a following close parenthesis.
     ```
     Yes: foo = (0,)
+
     No:  bar = (0, )
     ```
     - Immediately before a comma, semicolon, or colon:
     ```    
     Yes: if x == 4: print x, y; x, y = y, x
+
     No:  if x == 4 : print x , y ; x , y = y , x
     ```
  - However, in a slice the colon acts like a binary operator, and should have equal amounts on either side (treating it as the operator with the lowest priority). In an extended slice, both colons must have the same amount of spacing applied. Exception: when a slice parameter is omitted, the space is omitted.
@@ -23,11 +26,13 @@
  - Immediately before the open parenthesis that starts the argument list of a function call.
     ```
     Yes: spam(1)
+
     No:  spam (1)
     ```
  - Immediately before the open parenthesis that starts an indexing or slicing.
     ```
     Yes: dct['key'] = lst[index]
+
     No:  dct ['key'] = lst [index]
     ```
  - More than one space around an assignment (or other) operator to align it with another.
@@ -36,6 +41,7 @@
     x = 1
     y = 2
     long_variable = 3
+
     No:
     x             = 1
     y             = 2
@@ -74,6 +80,7 @@
     Yes:
     def munge(input: AnyStr): ...
     def munge() -> AnyStr: ...
+
     No:
     def munge(input:AnyStr): ...
     def munge()->PosInt: ...
@@ -83,6 +90,7 @@
     Yes:
     def munge(sep: AnyStr = None): ...
     def munge(input: AnyStr, sep: AnyStr = None, limit=1000): ...
+
     No:
     def munge(input: AnyStr=None): ...
     def munge(input: AnyStr, limit = 1000): ...
@@ -95,6 +103,7 @@
     do_one()
     do_two()
     do_three()
+
     No:
     if foo == 'blah': do_blah_thing()
     do_one(); do_two(); do_three()
