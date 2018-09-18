@@ -69,4 +69,33 @@
     def complex(real, imag = 0.0):
         return magic(r = real, i = imag)
     ```
-    
+ - Function annotations should use the normal rules for colons and always have spaces around the -> arrow if present.
+    ```
+    Yes:
+    def munge(input: AnyStr): ...
+    def munge() -> AnyStr: ...
+    No:
+    def munge(input:AnyStr): ...
+    def munge()->PosInt: ...
+    ```
+- When combining an argument annotation with a default value, use spaces around the = sign (but only for those arguments that have both an annotation and a default)
+    ```
+    Yes:
+    def munge(sep: AnyStr = None): ...
+    def munge(input: AnyStr, sep: AnyStr = None, limit=1000): ...
+    No:
+    def munge(input: AnyStr=None): ...
+    def munge(input: AnyStr, limit = 1000): ...
+    ```
+- Do not use compound statements:
+    ```
+    Yes:
+    if foo == 'blah':
+        do_blah_thing()
+    do_one()
+    do_two()
+    do_three()
+    No:
+    if foo == 'blah': do_blah_thing()
+    do_one(); do_two(); do_three()
+    ``` 
