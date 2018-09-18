@@ -9,4 +9,5 @@
     - [Source File Encoding](https://github.com/darthbhyrava/PEP_Styles/wiki/Source-File-Encoding)
     - [Module Level Dunder Names](https://www.python.org/dev/peps/pep-0008/#module-level-dunder-names)
 - [String Quotes](https://github.com/darthbhyrava/PEP_Styles/wiki/String-Quotes)
-- [Whitespaces]()
+- [Whitespaces](https://github.com/darthbhyrava/PEP_Styles/wiki/Whitespaces)
+- [Trailing Commas]()
