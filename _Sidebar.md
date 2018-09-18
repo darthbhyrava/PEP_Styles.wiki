@@ -10,4 +10,4 @@
     - [Module Level Dunder Names](https://www.python.org/dev/peps/pep-0008/#module-level-dunder-names)
 - [String Quotes](https://github.com/darthbhyrava/PEP_Styles/wiki/String-Quotes)
 - [Whitespaces](https://github.com/darthbhyrava/PEP_Styles/wiki/Whitespaces)
-- [Trailing Commas]()
+- [Trailing Commas](https://github.com/darthbhyrava/PEP_Styles/wiki/Trailing-Commas)
