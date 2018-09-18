@@ -115,7 +115,7 @@
          fo_blah_thing()
     for x in lst:
         total += x
-    while t<10:
+    while t < 10:
         t = delay()
 
     Rather not:
