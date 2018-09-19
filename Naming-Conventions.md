@@ -23,7 +23,7 @@ The following naming styles are commonly distinguished:
 
 ### Prescriptive: Naming Conventions
 #### Names To Avoid
- - Never use 'l', 'O', 'o' or 'I' - they can be confused with one and zero.
+ - Never use `l`, `O`, `o` or `I` - they can be confused with one and zero.
  - Identifiers used in the standard library must be ASCII compatible.
 #### Module and Package Names
  - Modules should have short, all-lowercase names. 
