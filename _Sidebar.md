@@ -12,4 +12,5 @@
 - [Whitespaces](https://github.com/darthbhyrava/PEP_Styles/wiki/Whitespaces)
 - [Trailing Commas](https://github.com/darthbhyrava/PEP_Styles/wiki/Trailing-Commas)
 - [Comments](https://github.com/darthbhyrava/PEP_Styles/wiki/Comments-and-Docstrings)
-- [Naming Conventions]()
+- [Naming Conventions](https://github.com/darthbhyrava/PEP_Styles/wiki/Naming-Conventions)
+- [Programming Recommendations]()
