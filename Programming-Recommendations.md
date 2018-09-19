@@ -116,5 +116,5 @@ No:
     No:    if greeting == True:
     Worse: if greeting is True:
     ```
-## Function Annotations
-- In order to be forward compatible, function annotations in Python 3 code should preferably use [PEP 484](https://www.python.org/dev/peps/pep-0484/) syntax.
+- Refer to [Function Annotations](https://www.python.org/dev/peps/pep-0008/#id52)
+- Refer to [Variable  Annotations](https://www.python.org/dev/peps/pep-0008/#id53)
