@@ -12,3 +12,7 @@ Now, Python 3 disallows mixing the use of tabs and spaces for indentation. We mu
 
 When invoking the Python 2 command line interpreter with the -t option, it issues warnings about code that illegally mixes tabs and spaces. When using -tt these warnings become errors. 
 
+***
+
+Standard Linters like [pylint]() will throw up errors when you pass the modules through without converting tabs to spaces. Doesn't mean that you use tabs when you code, but means that you should convert tabs to spaces before pushing code. An extra step of compromise, but worth it if you want to utilize vanilla linters in your project.
+
